@@ -1,0 +1,11 @@
+/* Portfolio Main Styles - Inherits from Landing.css */
+
+.app-portfolio {
+  min-height: 100vh;
+}
+
+/* Override some Home.css styles for dark theme */
+.home-section {
+  background: transparent !important;
+  color: #ffffff !important;
+}
