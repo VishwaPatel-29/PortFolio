@@ -194,18 +194,7 @@ Edit `src/components/About.jsx` in the `TerminalCard` component:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **React Team** - For the amazing React framework
-- **Framer Motion** - For smooth animations library
-- **React Icons** - For comprehensive icon library
-- **Vite** - For fast development experience
-
-## 📧 Contact
+## 📧 let's Get Connected
 
 - **Portfolio**: https://vishwa-portfolio.vercel.app
 - **GitHub**: https://github.com/VishwaPatel-29
