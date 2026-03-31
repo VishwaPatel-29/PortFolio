@@ -196,8 +196,8 @@ Edit `src/components/About.jsx` in the `TerminalCard` component:
 
 ## 📧 let's Get Connected
 
-- **Portfolio**: https://vishwa-portfolio.vercel.app
-- **GitHub**: https://github.com/VishwaPatel-29
+- **Portfolio**: https://vishwapatel-portfolio-byvishwa.netlify.app/
+- **GitHub**: https://github.com/VishwaPatel-29/PortFolio
 - **LinkedIn**: https://www.linkedin.com/in/vishwa-patel-8664473a0/
 - **Email**: vishwa29patel.cg@gmail.com
 
